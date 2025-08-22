@@ -1,0 +1,754 @@
+{
+  "jokes": [
+    {
+      "id": 1,
+      "setup": "Why don't scientists trust atoms?",
+      "punchline": "Because they make up everything!"
+    },
+    {
+      "id": 2,
+      "setup": "Why do programmers prefer dark mode?",
+      "punchline": "Because light attracts bugs!"
+    },
+    {
+      "id": 3,
+      "setup": "Why did the bicycle fall over?",
+      "punchline": "Because it was two-tired!"
+    },
+    {
+      "id": 4,
+      "setup": "What’s orange and sounds like a parrot?",
+      "punchline": "A carrot!"
+    },
+    {
+      "id": 5,
+      "setup": "Why don’t skeletons fight each other?",
+      "punchline": "They don’t have the guts."
+    },
+    {
+      "id": 6,
+      "setup": "What do you call fake spaghetti?",
+      "punchline": "An impasta!"
+    },
+    {
+      "id": 7,
+      "setup": "How does a penguin build its house?",
+      "punchline": "Igloos it together."
+    },
+    {
+      "id": 8,
+      "setup": "Why did the scarecrow win an award?",
+      "punchline": "Because he was outstanding in his field."
+    },
+    {
+      "id": 9,
+      "setup": "Why don’t some couples go to the gym?",
+      "punchline": "Because some relationships don’t work out."
+    },
+    {
+      "id": 10,
+      "setup": "What do you call cheese that isn't yours?",
+      "punchline": "Nacho cheese."
+    },
+    {
+      "id": 11,
+      "setup": "Why couldn’t the bicycle stand up by itself?",
+      "punchline": "It was two-tired."
+    },
+    {
+      "id": 12,
+      "setup": "What do you call a can opener that doesn’t work?",
+      "punchline": "A can’t opener."
+    },
+    {
+      "id": 13,
+      "setup": "What kind of shoes do ninjas wear?",
+      "punchline": "Sneakers."
+    },
+    {
+      "id": 14,
+      "setup": "Why did the golfer bring two pairs of pants?",
+      "punchline": "In case he got a hole in one."
+    },
+    {
+      "id": 15,
+      "setup": "Why do bees have sticky hair?",
+      "punchline": "Because they use honeycombs."
+    },
+    {
+      "id": 16,
+      "setup": "What do you call a fish with no eyes?",
+      "punchline": "Fsh."
+    },
+    {
+      "id": 17,
+      "setup": "Why did the tomato turn red?",
+      "punchline": "Because it saw the salad dressing."
+    },
+    {
+      "id": 18,
+      "setup": "What do you call a bear with no teeth?",
+      "punchline": "A gummy bear."
+    },
+    {
+      "id": 19,
+      "setup": "How do you make holy water?",
+      "punchline": "You boil the hell out of it."
+    },
+    {
+      "id": 20,
+      "setup": "Why do cows have hooves instead of feet?",
+      "punchline": "Because they lactose."
+    },
+    {
+      "id": 21,
+      "setup": "What do you call a snowman with a six-pack?",
+      "punchline": "An abdominal snowman."
+    },
+    {
+      "id": 22,
+      "setup": "Why was the math book sad?",
+      "punchline": "Because it had too many problems."
+    },
+    {
+      "id": 23,
+      "setup": "What do you call an alligator in a vest?",
+      "punchline": "An investigator."
+    },
+    {
+      "id": 24,
+      "setup": "Why did the coffee file a police report?",
+      "punchline": "It got mugged."
+    },
+    {
+      "id": 25,
+      "setup": "How does a rabbi make coffee?",
+      "punchline": "Hebrews it."
+    },
+    {
+      "id": 26,
+      "setup": "Why can’t you hear a pterodactyl use the restroom?",
+      "punchline": "The “P” is silent."
+    },
+    {
+      "id": 27,
+      "setup": "What does a lemon say when it answers the phone?",
+      "punchline": "Yellow!"
+    },
+    {
+      "id": 28,
+      "setup": "What do you call a belt made out of watches?",
+      "punchline": "A waist of time."
+    },
+    {
+      "id": 29,
+      "setup": "Why was six afraid of seven?",
+      "punchline": "Because 7 8 9."
+    },
+    {
+      "id": 30,
+      "setup": "What do you call a factory that sells passable products?",
+      "punchline": "A satisfactory."
+    },
+    {
+      "id": 31,
+      "setup": "What musical instrument is found in the bathroom?",
+      "punchline": "A tuba toothpaste."
+    },
+    {
+      "id": 32,
+      "setup": "Why did the cookie go to the hospital?",
+      "punchline": "Because it felt crummy."
+    },
+    {
+      "id": 33,
+      "setup": "Why did the stadium get hot after the game?",
+      "punchline": "All the fans left."
+    },
+    {
+      "id": 34,
+      "setup": "How do you organize a space party?",
+      "punchline": "You planet."
+    },
+    {
+      "id": 35,
+      "setup": "Why don’t oysters share their pearls?",
+      "punchline": "Because they’re shellfish."
+    },
+    {
+      "id": 36,
+      "setup": "What did the grape do when he got stepped on?",
+      "punchline": "Nothing, he just let out a little wine."
+    },
+    {
+      "id": 37,
+      "setup": "How does the ocean say hi?",
+      "punchline": "It waves."
+    },
+    {
+      "id": 38,
+      "setup": "Why was the broom late?",
+      "punchline": "It over swept."
+    },
+    {
+      "id": 39,
+      "setup": "What do you call a lion with two heads?",
+      "punchline": "Anything you want—he can’t hear you."
+    },
+    {
+      "id": 40,
+      "setup": "Why did the computer show up at work late?",
+      "punchline": "It had a hard drive."
+    },
+    {
+      "id": 41,
+      "setup": "Why was the math lecture so long?",
+      "punchline": "The professor kept going off on a tangent."
+    },
+    {
+      "id": 42,
+      "setup": "Why did the picture go to jail?",
+      "punchline": "Because it was framed."
+    },
+    {
+      "id": 43,
+      "setup": "What kind of tree fits in your hand?",
+      "punchline": "A palm tree."
+    },
+    {
+      "id": 44,
+      "setup": "Why didn’t the melons get married?",
+      "punchline": "Because they cantaloupe."
+    },
+    {
+      "id": 45,
+      "setup": "What do you call a cow with no legs?",
+      "punchline": "Ground beef."
+    },
+    {
+      "id": 46,
+      "setup": "What do you call a cow with two legs?",
+      "punchline": "Lean beef."
+    },
+    {
+      "id": 47,
+      "setup": "How do you catch a squirrel?",
+      "punchline": "Climb a tree and act like a nut."
+    },
+    {
+      "id": 48,
+      "setup": "Why did the golfer wear two pairs of pants?",
+      "punchline": "In case he got a hole in one."
+    },
+    {
+      "id": 49,
+      "setup": "What do you call someone with no body and no nose?",
+      "punchline": "Nobody knows."
+    },
+    {
+      "id": 50,
+      "setup": "Why don’t scientists trust stairs?",
+      "punchline": "Because they’re always up to something."
+    },
+    {
+      "id": 51,
+      "setup": "Why did the orange stop?",
+      "punchline": "It ran out of juice."
+    },
+    {
+      "id": 52,
+      "setup": "What do dentists call their x-rays?",
+      "punchline": "Tooth pics."
+    },
+    {
+      "id": 53,
+      "setup": "I used to hate facial hair.",
+      "punchline": "But then it grew on me."
+    },
+    {
+      "id": 54,
+      "setup": "What do you call a broken pencil?",
+      "punchline": "Pointless."
+    },
+    {
+      "id": 55,
+      "setup": "Why don’t seagulls fly over the bay?",
+      "punchline": "Because then they’d be bay-gulls."
+    },
+    {
+      "id": 56,
+      "setup": "Why did the scarecrow keep getting promoted?",
+      "punchline": "Because he was outstanding in his field!"
+    },
+    {
+      "id": 57,
+      "setup": "Why do bicycles fall over?",
+      "punchline": "Because they’re two tired!"
+    },
+    {
+      "id": 58,
+      "setup": "Why can’t your nose be 12 inches long?",
+      "punchline": "Because then it would be a foot."
+    },
+    {
+      "id": 59,
+      "setup": "What did one wall say to the other?",
+      "punchline": "I’ll meet you at the corner."
+    },
+    {
+      "id": 60,
+      "setup": "Why don’t programmers like nature?",
+      "punchline": "It has too many bugs."
+    },
+    {
+      "id": 61,
+      "setup": "What do you call a magician who loses magic?",
+      "punchline": "Ian."
+    },
+    {
+      "id": 62,
+      "setup": "How do you make a tissue dance?",
+      "punchline": "Put a little boogie in it."
+    },
+    {
+      "id": 63,
+      "setup": "Why did the math book look sad?",
+      "punchline": "Because it had too many problems."
+    },
+    {
+      "id": 64,
+      "setup": "What do you call a dog that can do magic?",
+      "punchline": "A Labracadabrador."
+    },
+    {
+      "id": 65,
+      "setup": "Why can’t you give Elsa a balloon?",
+      "punchline": "Because she will let it go."
+    },
+    {
+      "id": 66,
+      "setup": "What do you call two birds in love?",
+      "punchline": "Tweethearts."
+    },
+    {
+      "id": 67,
+      "setup": "Why did the coffee go to the jail?",
+      "punchline": "Because it got mugged."
+    },
+    {
+      "id": 68,
+      "setup": "Why did the bee get married?",
+      "punchline": "Because he found his honey!"
+    },
+    {
+      "id": 69,
+      "setup": "What did the janitor say when he jumped out of the closet?",
+      "punchline": "Supplies!"
+    },
+    {
+      "id": 70,
+      "setup": "Why did the stadium get so cool?",
+      "punchline": "Because every seat had a fan."
+    },
+    {
+      "id": 71,
+      "setup": "What do you call ghosts with a broken leg?",
+      "punchline": "Limp spirits."
+    },
+    {
+      "id": 72,
+      "setup": "Why don’t ants get sick?",
+      "punchline": "Because they have tiny ant-bodies."
+    },
+    {
+      "id": 73,
+      "setup": "What did one hat say to the other?",
+      "punchline": "You stay here. I’ll go on ahead."
+    },
+    {
+      "id": 74,
+      "setup": "Why did the golfer bring an extra shoe?",
+      "punchline": "In case he got a hole in one."
+    },
+    {
+      "id": 75,
+      "setup": "How do you make a lemon drop?",
+      "punchline": "Just let it fall."
+    },
+    {
+      "id": 76,
+      "setup": "What do you call a belt with a watch on it?",
+      "punchline": "A waist of time."
+    },
+    {
+      "id": 77,
+      "setup": "Why did the ship blush?",
+      "punchline": "Because it saw the ship’s bottom."
+    },
+    {
+      "id": 78,
+      "setup": "Why did the banana go to the doctor?",
+      "punchline": "Because it wasn’t peeling well."
+    },
+    {
+      "id": 79,
+      "setup": "Why don’t teddy bears ever eat dessert?",
+      "punchline": "Because they are stuffed."
+    },
+    {
+      "id": 80,
+      "setup": "What do you get from a pampered cow?",
+      "punchline": "Spoiled milk."
+    },
+    {
+      "id": 81,
+      "setup": "Why did the picture go to jail?",
+      "punchline": "Because it was framed."
+    },
+    {
+      "id": 82,
+      "setup": "Why did the skeleton cross the road?",
+      "punchline": "To get to the body shop."
+    },
+    {
+      "id": 83,
+      "setup": "Why couldn’t the pirate learn the alphabet?",
+      "punchline": "Because he got stuck at “C.”"
+    },
+    {
+      "id": 84,
+      "setup": "How do you fix a broken pumpkin?",
+      "punchline": "With a pumpkin patch."
+    },
+    {
+      "id": 85,
+      "setup": "Why was the broom happy?",
+      "punchline": "Because it swept well."
+    },
+    {
+      "id": 86,
+      "setup": "What’s brown and sticky?",
+      "punchline": "A stick."
+    },
+    {
+      "id": 87,
+      "setup": "What do you call a lazy kangaroo?",
+      "punchline": "A pouch potato."
+    },
+    {
+      "id": 88,
+      "setup": "Why did the computer go to therapy?",
+      "punchline": "It had too many bytes."
+    },
+    {
+      "id": 89,
+      "setup": "What do you call a pile of cats?",
+      "punchline": "A meowntain."
+    },
+    {
+      "id": 90,
+      "setup": "Why did the scarecrow get promoted?",
+      "punchline": "Because he was outstanding in his field."
+    },
+    {
+      "id": 91,
+      "setup": "How do you stop an astronaut’s baby from crying?",
+      "punchline": "You rocket."
+    },
+    {
+      "id": 92,
+      "setup": "Why did the cookie cry?",
+      "punchline": "Because his mom was a wafer too long."
+    },
+    {
+      "id": 93,
+      "setup": "What do you give a sick lemon?",
+      "punchline": "Lemonaid."
+    },
+    {
+      "id": 94,
+      "setup": "Why was the cat sitting on the computer?",
+      "punchline": "He wanted to keep an eye on the mouse."
+    },
+    {
+      "id": 95,
+      "setup": "What did the ocean say to the beach?",
+      "punchline": "Nothing, it just waved."
+    },
+    {
+      "id": 96,
+      "setup": "Why did the germ cross the microscope?",
+      "punchline": "To get to the other slide."
+    },
+    {
+      "id": 97,
+      "setup": "What kind of key opens a banana?",
+      "punchline": "A mon-key."
+    },
+    {
+      "id": 98,
+      "setup": "Why did the hipster burn his tongue?",
+      "punchline": "He drank his coffee before it was cool."
+    },
+    {
+      "id": 99,
+      "setup": "What did one elevator say to the other?",
+      "punchline": "I think I’m coming down with something."
+    },
+    {
+      "id": 100,
+      "setup": "Why was the math lecture so long?",
+      "punchline": "Because the professor went off on too many tangents."
+    },
+    {
+      "id": 101,
+      "setup": "Why did the computer go to art school?",
+      "punchline": "Because it wanted to learn how to draw bytes."
+    },
+    {
+      "id": 102,
+      "setup": "Why do cows wear bells?",
+      "punchline": "Because their horns don’t work."
+    },
+    {
+      "id": 103,
+      "setup": "Why did the bicycle collapse?",
+      "punchline": "It was two tired."
+    },
+    {
+      "id": 104,
+      "setup": "Why did the cookie go to the doctor?",
+      "punchline": "Because it felt crumby."
+    },
+    {
+      "id": 105,
+      "setup": "Why did the robot go on vacation?",
+      "punchline": "To recharge its batteries."
+    },
+    {
+      "id": 106,
+      "setup": "What do you get when you cross a snowman and a dog?",
+      "punchline": "Frostbite."
+    },
+    {
+      "id": 107,
+      "setup": "What do you call a computer superhero?",
+      "punchline": "Captain Processor."
+    },
+    {
+      "id": 108,
+      "setup": "Why did the phone wear glasses?",
+      "punchline": "Because it lost its contacts."
+    },
+    {
+      "id": 109,
+      "setup": "Why was the broom late for work?",
+      "punchline": "It over-swept."
+    },
+    {
+      "id": 110,
+      "setup": "Why did the banana go to the party?",
+      "punchline": "Because it was a-peeling."
+    },
+    {
+      "id": 111,
+      "setup": "What do you call a sleeping bull?",
+      "punchline": "A bulldozer."
+    },
+    {
+      "id": 112,
+      "setup": "Why did the stadium get so cool?",
+      "punchline": "Because it was filled with fans."
+    },
+    {
+      "id": 113,
+      "setup": "What do you call a fish that practices medicine?",
+      "punchline": "A sturgeon."
+    },
+    {
+      "id": 114,
+      "setup": "Why did the tomato turn red?",
+      "punchline": "Because it saw the salad dressing."
+    },
+    {
+      "id": 115,
+      "setup": "Why did the programmer quit his job?",
+      "punchline": "Because he didn’t get arrays."
+    },
+    {
+      "id": 116,
+      "setup": "Why did the football team go to the bank?",
+      "punchline": "To get their quarterback."
+    },
+    {
+      "id": 117,
+      "setup": "Why did the belt get arrested?",
+      "punchline": "For holding up a pair of pants."
+    },
+    {
+      "id": 118,
+      "setup": "Why did the elevator break up with the stairs?",
+      "punchline": "It found the relationship too one-sided."
+    },
+    {
+      "id": 119,
+      "setup": "Why did the skeleton go to the party alone?",
+      "punchline": "He had no body to go with him."
+    },
+    {
+      "id": 120,
+      "setup": "Why did the cat sit on the computer?",
+      "punchline": "To keep an eye on the mouse."
+    },
+    {
+      "id": 121,
+      "setup": "Why did the music teacher need a ladder?",
+      "punchline": "To reach the high notes."
+    },
+    {
+      "id": 122,
+      "setup": "Why did the keyboard break up with the mouse?",
+      "punchline": "It felt clicked out."
+    },
+    {
+      "id": 123,
+      "setup": "What did one volcano say to the other?",
+      "punchline": "I lava you."
+    },
+    {
+      "id": 124,
+      "setup": "Why was the math book anxious?",
+      "punchline": "Because it had too many variables."
+    },
+    {
+      "id": 125,
+      "setup": "Why do ducks have feathers?",
+      "punchline": "To cover their butt-quacks."
+    },
+    {
+      "id": 126,
+      "setup": "Why do ghosts love elevators?",
+      "punchline": "Because it lifts their spirits."
+    },
+    {
+      "id": 127,
+      "setup": "Why did the man put his money in the blender?",
+      "punchline": "He wanted to make some liquid assets."
+    },
+    {
+      "id": 128,
+      "setup": "Why do fish live in salt water?",
+      "punchline": "Because pepper makes them sneeze."
+    },
+    {
+      "id": 129,
+      "setup": "What did the fisherman say to the magician?",
+      "punchline": "Pick a cod, any cod."
+    },
+    {
+      "id": 130,
+      "setup": "Why don’t eggs tell jokes?",
+      "punchline": "They’d crack each other up."
+    },
+    {
+      "id": 131,
+      "setup": "Why was the belt so stressed?",
+      "punchline": "It was always under pressure."
+    },
+    {
+      "id": 132,
+      "setup": "Why did the light bulb fail school?",
+      "punchline": "Because it wasn’t too bright."
+    },
+    {
+      "id": 133,
+      "setup": "Why did the shoe go to therapy?",
+      "punchline": "It had too many soles to talk about."
+    },
+    {
+      "id": 134,
+      "setup": "Why was the broom confident?",
+      "punchline": "Because it swept all the competition."
+    },
+    {
+      "id": 135,
+      "setup": "Why did the baker go broke?",
+      "punchline": "He couldn’t make enough dough."
+    },
+    {
+      "id": 136,
+      "setup": "Why did the gardener quit?",
+      "punchline": "Because his celery wasn’t high enough."
+    },
+    {
+      "id": 137,
+      "setup": "Why did the photo go to jail?",
+      "punchline": "It was framed."
+    },
+    {
+      "id": 138,
+      "setup": "Why did the chef get locked out?",
+      "punchline": "Because he lost his thyme."
+    },
+    {
+      "id": 139,
+      "setup": "Why did the phone go to therapy?",
+      "punchline": "It lost its connection."
+    },
+    {
+      "id": 140,
+      "setup": "Why was the clock in therapy?",
+      "punchline": "It was feeling second-hand."
+    },
+    {
+      "id": 141,
+      "setup": "Why did the musician get kicked out of class?",
+      "punchline": "He kept playing by ear."
+    },
+    {
+      "id": 142,
+      "setup": "Why was the computer cold?",
+      "punchline": "Because it left its Windows open."
+    },
+    {
+      "id": 143,
+      "setup": "Why did the calendar go to therapy?",
+      "punchline": "It had too many dates."
+    },
+    {
+      "id": 144,
+      "setup": "Why did the car apply for a job?",
+      "punchline": "It wanted to get hired."
+    },
+    {
+      "id": 145,
+      "setup": "Why did the bed go to school?",
+      "punchline": "It wanted to get more sheets of knowledge."
+    },
+    {
+      "id": 146,
+      "setup": "Why did the battery break up with the charger?",
+      "punchline": "It felt drained."
+    },
+    {
+      "id": 147,
+      "setup": "Why did the printer break up with the paper?",
+      "punchline": "It had trust issues."
+    },
+    {
+      "id": 148,
+      "setup": "Why did the library get kicked out of the party?",
+      "punchline": "Because it was too quiet."
+    },
+    {
+      "id": 149,
+      "setup": "Why did the math teacher love trees?",
+      "punchline": "Because they had square roots."
+    },
+    {
+      "id": 150,
+      "setup": "Why did the pen go to the principal?",
+      "punchline": "It got into ink trouble."
+    }
+  ]
+}
